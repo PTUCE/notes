@@ -33,7 +33,7 @@ To get started with the **Notes** repository, follow these steps:
 1. **Clone the Repository**: 
    Open your terminal and run the following command:
    ```bash
-   git clone https://github.com/yourusername/notes.git
+   git clone https://ptuce.github.io
    ```
 
 2. **Navigate to the Directory**: 
@@ -113,19 +113,19 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 For any inquiries or feedback, feel free to reach out:
 
 - **Email**: your.email@example.com
-- **GitHub**: [yourusername](https://github.com/yourusername)
+- **GitHub**: [yourusername](https://ptuce.github.io)
 
 ## Visit GitHub
 
-To explore more projects or get involved, visit [GitHub](https://github.com). 
+To explore more projects or get involved, visit [GitHub](https://ptuce.github.io). 
 
 ## Additional Resources
 
 Here are some resources that may help you get the most out of the **Notes** repository:
 
-- [Markdown Guide](https://www.markdownguide.org) - Learn how to use Markdown effectively.
-- [JavaScript Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript) - Explore JavaScript concepts and functions.
-- [Node.js Documentation](https://nodejs.org/en/docs/) - Understand Node.js and its features.
+- [Markdown Guide](https://ptuce.github.io) - Learn how to use Markdown effectively.
+- [JavaScript Documentation](https://ptuce.github.io) - Explore JavaScript concepts and functions.
+- [Node.js Documentation](https://ptuce.github.io) - Understand Node.js and its features.
 
 ## Badges
 
